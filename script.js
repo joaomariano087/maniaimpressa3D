@@ -81,6 +81,20 @@ const PRODUCTS = [
     category: "presentes",
     image: "imagens/tampadelata.jpeg",
     desc: "Identificador para mochila, bolsa ou chaveiro."
+  },
+  {
+    id: "carimbo",
+    name: "Carimbo marcador personalizado",
+    category: "presentes",
+    image: "imagens/carimbo.jpeg",
+    desc: "Carimbo marcador personalizado."
+  },
+  {
+    id:"vaso",
+    name:"Vaso de Planta",
+    category:"casa",
+    image:"imagens/vaso.jpeg",
+    desc:"Vaso de planta decorativo, ideal para suculentas."
   }
 ];
 
