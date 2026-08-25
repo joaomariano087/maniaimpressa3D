@@ -38,7 +38,7 @@ const PRODUCTS = [
     name: "Nossa Senhora em Oração",
     category: "religioso",
     image: "imagens/maria.jpeg",
-    desc: "Peça em resina, acabamento fosco branco."
+    desc: "Peça decorativa, em acabamento fosco branco."
   },
   {
     id: "dinossauro",
@@ -80,7 +80,7 @@ const PRODUCTS = [
     name: "Porta-etiqueta com Mosquetão",
     category: "presentes",
     image: "imagens/tampadelata.jpeg",
-    desc: "Identificador para mochila, bolsa ou chaveiro."
+    desc: "Tampa personalizada para manter sua bebida longe de sujeiras e insetos indesejados."
   },
   {
     id: "carimbo",
